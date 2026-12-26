@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="344" viewBox="0 0 880 344" role="img" aria-labelledby="title description" xml:lang="ru" font-family="Arial, Helvetica, sans-serif" fill="#192B34">
+  <title id="title">Отправка работы на проверку. Текст и контраст кнопки до и после правки</title>
+  <desc id="description">В черновике «Тестирование API» белая надпись «Продолжить» на фоне #0D9488 имеет контраст 3.74:1. После правки чёрная надпись «Отправить на проверку» на том же фоне имеет контраст 5.61:1. Для обычного текста минимум WCAG AA составляет 4.5:1.</desc>
+  <rect width="880" height="344" fill="#FFFFFF"/>
+
+  <g transform="translate(24 0)">
+    <text y="42" font-size="26" font-weight="700">До</text>
+    <g fill="#A1361A">
+      <circle cx="310" cy="33" r="10" stroke="#A1361A" stroke-width="2" fill="none"/>
+      <path d="M306.5 29.5l7 7m0-7l-7 7" fill="none" stroke="#A1361A" stroke-width="2" stroke-linecap="round"/>
+      <text x="400" y="41" font-size="23" font-weight="700" text-anchor="end">3.74:1</text>
+    </g>
+
+    <rect x=".5" y="62.5" width="399" height="169" rx="10" fill="#FFFFFF" stroke="#BBC9CE"/>
+    <text x="20" y="101" font-size="21" font-weight="700">Тестирование API</text>
+    <text x="380" y="100" text-anchor="end" font-size="16" fill="#465B65">Черновик</text>
+    <g fill="none" stroke="#465B65" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M23 118h9l5 5v13H23zM32 118v5h5M26.5 127h7m-7 4h5"/>
+    </g>
+    <text x="47" y="133" font-size="16" fill="#354955">test_api.py</text>
+    <rect x="20" y="162" width="360" height="50" rx="6" fill="#0D9488"/>
+    <text x="200" y="193" text-anchor="middle" font-size="17" font-weight="400" fill="#FFFFFF">Продолжить</text>
+
+    <g font-size="16" fill="#354955">
+      <rect x=".5" y="256.5" width="15" height="15" rx="3" stroke="#738791" fill="#FFFFFF"/>
+      <text x="24" y="270">Текст <tspan font-family="Menlo, Consolas, monospace" fill="#192B34">#FFFFFF</tspan></text>
+      <rect x="218" y="256" width="16" height="16" rx="3" fill="#0D9488"/>
+      <text x="242" y="270">Фон <tspan font-family="Menlo, Consolas, monospace" fill="#192B34">#0D9488</tspan></text>
+    </g>
+  </g>
+
+  <g transform="translate(456 0)">
+    <text y="42" font-size="26" font-weight="700">После</text>
+    <g fill="#006657">
+      <circle cx="310" cy="33" r="10" stroke="#006657" stroke-width="2" fill="none"/>
+      <path d="M305 33l3.5 3.5 6-7" fill="none" stroke="#006657" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="400" y="41" font-size="23" font-weight="700" text-anchor="end">5.61:1</text>
+    </g>
+
+    <rect x=".5" y="62.5" width="399" height="169" rx="10" fill="#FFFFFF" stroke="#BBC9CE"/>
+    <text x="20" y="101" font-size="21" font-weight="700">Тестирование API</text>
+    <text x="380" y="100" text-anchor="end" font-size="16" fill="#465B65">Черновик</text>
+    <g fill="none" stroke="#465B65" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M23 118h9l5 5v13H23zM32 118v5h5M26.5 127h7m-7 4h5"/>
+    </g>
+    <text x="47" y="133" font-size="16" fill="#354955">test_api.py</text>
+    <rect x="20" y="162" width="360" height="50" rx="6" fill="#0D9488"/>
+    <text x="200" y="193" text-anchor="middle" font-size="17" font-weight="400" fill="#000000">Отправить на проверку</text>
+
+    <g font-size="16" fill="#354955">
+      <rect x="0" y="256" width="16" height="16" rx="3" fill="#000000"/>
+      <text x="24" y="270">Текст <tspan font-family="Menlo, Consolas, monospace" fill="#192B34">#000000</tspan></text>
+      <rect x="218" y="256" width="16" height="16" rx="3" fill="#0D9488"/>
+      <text x="242" y="270">Фон <tspan font-family="Menlo, Consolas, monospace" fill="#192B34">#0D9488</tspan></text>
+    </g>
+  </g>
+
+  <path d="M24 293.5H856" stroke="#D3DCE0"/>
+  <text x="440" y="323" text-anchor="middle" fill="#354955" font-size="16">Минимальный контраст обычного текста по WCAG 2.2 AA — <tspan font-weight="700">4.5:1</tspan></text>
+</svg>

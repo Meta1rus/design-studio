@@ -1,0 +1,10 @@
+{
+  "name": "meta1rus-design",
+  "interface": { "displayName": "Design Studio by Meta1rus" },
+  "plugins": [{
+    "name": "design-studio",
+    "source": { "source": "local", "path": "./plugins/design-studio" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+    "category": "Design"
+  }]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design-studio",
+  "version": "1.0.0",
+  "description": "Design and review websites and apps with real UI copy, Cyrillic font coverage and colour contrast checks.",
+  "author": { "name": "Meta1rus", "url": "https://github.com/Meta1rus" },
+  "repository": "https://github.com/Meta1rus/design-studio",
+  "keywords": ["design", "ui", "accessibility", "cyrillic", "typography"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Design Studio",
+        "shortDescription": "Design and review interfaces with real content",
+        "longDescription": "Design for a specific audience, choose typography and colours, refine English or Russian UI copy and check responsive behaviour. Includes local contrast and glyph tests.",
+        "category": "Design",
+        "capabilities": ["Read","Write"],
+        "defaultPrompt": [
+          "Use $design-studio:design-ui to critique the main screen. Give me three concrete fixes before changing code.",
+          "Используй $design-studio:design-ui для редизайна этого экрана. Проверь русский текст на телефоне."
+        ]
+      }
+    }
+  }
+}

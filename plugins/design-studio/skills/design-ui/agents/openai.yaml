@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Studio · UI"
+  short_description: "Design and review interfaces with real content"
+  default_prompt: "Use $design-ui to review this screen with realistic text, including its smallest layout."
