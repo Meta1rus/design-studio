@@ -1,6 +1,6 @@
 # Design Studio
 
-[English](README.en.md) · [Скачать ZIP](https://github.com/Meta1rus/design-studio/archive/refs/heads/main.zip) · [Попробовать на примере](examples/try-it.md) · [Сообщить о проблеме](https://github.com/Meta1rus/design-studio/issues/new/choose)
+[English](README.en.md) · [Скачать скилл](https://raw.githubusercontent.com/Meta1rus/design-studio/main/downloads/design-ui.zip) · [Плагин Codex](https://raw.githubusercontent.com/Meta1rus/design-studio/main/downloads/design-studio-plugin.zip) · [Исходники](https://github.com/Meta1rus/design-studio/archive/refs/heads/main.zip) · [Попробовать на примере](examples/try-it.md) · [Сообщить о проблеме](https://github.com/Meta1rus/design-studio/issues/new/choose)
 
 **Скилл для Codex и других агентов, которые создают сайты и приложения.** `design-ui` помогает определить, зачем человек открыл экран, выбрать композицию, подобрать шрифт с кириллицей и проверить интерфейс на реальном тексте.
 
@@ -20,7 +20,7 @@ npx skills add Meta1rus/design-studio --skill design-ui -a codex
 
 > $design-ui Посмотри на первый экран. Что здесь может сделать человек, который пришёл впервые? Покажи три конкретные проблемы, предложи новые подписи и объясни, что изменится на телефоне. Пока не меняй код.
 
-Если проекта под рукой нет, скопируйте [готовое задание с исходными данными](examples/try-it.md). Для ручной установки распакуйте ZIP и скопируйте папку [design-ui](plugins/design-studio/skills/design-ui) целиком в `.agents/skills/` своего проекта. Если хотите использовать скилл во всех проектах Codex, выберите `~/.agents/skills/` вместо папки проекта. Существующую версию сначала проверьте.
+Если проекта под рукой нет, скопируйте [готовое задание с исходными данными](examples/try-it.md). Для ручной установки распакуйте [design-ui.zip](https://raw.githubusercontent.com/Meta1rus/design-studio/main/downloads/design-ui.zip) и скопируйте папку [design-ui](plugins/design-studio/skills/design-ui) целиком в `.agents/skills/` своего проекта. Если хотите использовать скилл во всех проектах Codex, выберите `~/.agents/skills/` вместо папки проекта. Существующую версию сначала проверьте.
 
 ## Как он работает
 
@@ -53,6 +53,8 @@ python3 plugins/design-studio/skills/design-ui/scripts/check_ui.py --font ./font
 Без `--text` проверяются русские буквы обоих регистров, цифры и несколько знаков типографики. Код 0 означает успех, 1 — недостаточный контраст или пропущенные символы, 2 — ошибку или недоступную проверку. Скрипт проверяет сплошные цвета и таблицу знаков файла. Для градиентов, фотографий и подмены шрифта нужен просмотр страницы.
 
 ## Полная сборка
+
+В [ZIP плагина](https://raw.githubusercontent.com/Meta1rus/design-studio/main/downloads/design-studio-plugin.zip) тот же самостоятельный скилл в формате с манифестом `plugin.json`. [Контрольные суммы](downloads/SHA256SUMS) доступны для обоих архивов.
 
 Основной скилл работает сам по себе. [Инструкция по сборке](STUDIO.md) добавляет шесть инструментов для отдельных этапов работы. Их исходники загружаются из проектов авторов только при явном запуске сборщика. Выберите один вариант установки, чтобы избежать дублей.
 

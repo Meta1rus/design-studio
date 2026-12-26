@@ -1,6 +1,6 @@
 # Design Studio
 
-[По-русски](README.md) · [Download ZIP](https://github.com/Meta1rus/design-studio/archive/refs/heads/main.zip) · [Example brief](examples/try-it.md) · [Issues](https://github.com/Meta1rus/design-studio/issues/new/choose)
+[По-русски](README.md) · [Download skill](https://raw.githubusercontent.com/Meta1rus/design-studio/main/downloads/design-ui.zip) · [Codex plugin](https://raw.githubusercontent.com/Meta1rus/design-studio/main/downloads/design-studio-plugin.zip) · [Source code](https://github.com/Meta1rus/design-studio/archive/refs/heads/main.zip) · [Example brief](examples/try-it.md) · [Issues](https://github.com/Meta1rus/design-studio/issues/new/choose)
 
 **A UI design skill for coding agents.** Use `design-ui` to plan a page, revise a single screen, or check an implementation. It works with real copy, includes a Russian UX writing guide and checks whether local font files cover the characters you need. The core instructions are in Russian. Ask your agent to respond in your preferred language.
 
@@ -18,7 +18,7 @@ Open a new chat for the project and try this prompt.
 
 > $design-ui Review the first screen from a first-time visitor’s perspective. Show three concrete usability problems, rewrite the confusing labels and explain how the layout should change on a phone. Keep the code unchanged.
 
-For manual installation, copy the entire [design-ui](plugins/design-studio/skills/design-ui) folder from the extracted download into your project's `.agents/skills/` or your user's `~/.agents/skills/`. Use one installation method. The [optional full build](STUDIO.md) adds six specialist skills.
+For manual installation, copy the entire [design-ui](plugins/design-studio/skills/design-ui) folder from [design-ui.zip](https://raw.githubusercontent.com/Meta1rus/design-studio/main/downloads/design-ui.zip) into your project's `.agents/skills/` or your user's `~/.agents/skills/`. The [plugin ZIP](https://raw.githubusercontent.com/Meta1rus/design-studio/main/downloads/design-studio-plugin.zip) packages the same skill with a plugin manifest. See [SHA-256 checksums](downloads/SHA256SUMS). Use one installation method. The [optional full build](STUDIO.md) adds six specialist skills.
 
 ## Local checks
 
